@@ -11,7 +11,7 @@
 
 ## Download and run
 
-1. Close JogBridge, including any tray instance. Download the offline installer ending in **`-Setup-x64.exe`** from [Releases](https://github.com/JogBridge/releases/releases). Version 1.0.0 is unsigned.
+1. Close JogBridge, including any tray instance. Download the offline installer ending in **`-Setup-x64.exe`** from [Releases](https://github.com/JogBridge/releases/releases). This build is self-signed. Windows may display an unknown publisher warning.
 2. Select English or Japanese, an empty folder and your shortcut preferences. Startup at sign-in is optional.
 3. Choose **Virtual device → Run test** to try a mapping, or select your controller under **Input**.
 
@@ -21,7 +21,7 @@ For portable use, extract the entire **`-win-x64.zip`** archive and start **JogB
 
 ## Verify a download
 
-Compare the installer hash with the matching **.exe.sha256** file. For the portable ZIP and Qt sources, use **SHA256SUMS.txt** from the same release.
+Compare the installer hash with the matching **.exe.sha256** file. The installer, installed app and uninstaller use the JogBridge self-signed certificate with SHA-256 fingerprint `0CC173DAF386718D0C7A0008FF4D42066EAFA9B1A64A4018E980E664230FD1ED`. The original portable ZIP is unchanged and contains the unsigned application. For the portable ZIP and Qt sources, use **SHA256SUMS.txt** from the same release.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -Path .\JogBridge-*-Setup-x64.exe
