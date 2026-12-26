@@ -2,7 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge for Windows</h1>
-<p align="center">Official portable builds for Windows x64.</p>
+<p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.0.0/JogBridge-1.0.0-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.0.0/JogBridge-1.0.0-win-x64.zip">Portable ZIP</a></p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">Browse releases</a> ·
   <a href="https://github.com/JogBridge/controller-packs">Controller catalog</a> ·
@@ -11,31 +11,34 @@
 
 ## Download and run
 
-1. Open [Releases](https://github.com/JogBridge/releases/releases) and choose a published version. Preview builds carry a **Pre-release** label.
-2. Under **Assets**, download the file ending in **`-win-x64.zip`**. GitHub’s automatic **Source code** downloads contain this distribution repository.
-3. Extract the whole ZIP to a writable folder. Launch **JogBridge.exe** with its folders alongside it.
-4. Choose **Virtual device → Run test** to try a mapping, or select your controller under **Input**.
+1. Close JogBridge, including any tray instance. Download the offline installer ending in **`-Setup-x64.exe`** from [Releases](https://github.com/JogBridge/releases/releases). Version 1.0.0 is unsigned.
+2. Select English or Japanese, an empty folder and your shortcut preferences. Startup at sign-in is optional.
+3. Choose **Virtual device → Run test** to try a mapping, or select your controller under **Input**.
+
+For portable use, extract the entire **`-win-x64.zip`** archive and start **JogBridge.exe**. Use one installation method at a time.
 
 ![JogBridge mapping a Traktor Kontrol S4 MK3 using a virtual input](assets/s4mk3.png)
 
 ## Verify a download
 
-Download **SHA256SUMS.txt** from the same release. In PowerShell, run the command below in the download folder and compare the hash for your ZIP with its entry in the checksum file.
+Compare the installer hash with the matching **.exe.sha256** file. For the portable ZIP and Qt sources, use **SHA256SUMS.txt** from the same release.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path .\JogBridge-*-win-x64.zip
-Get-Content .\SHA256SUMS.txt
+Get-FileHash -Algorithm SHA256 -Path .\JogBridge-*-Setup-x64.exe
+Get-Content .\JogBridge-*-Setup-x64.exe.sha256
 ```
 
 | File | Contents |
 | --- | --- |
+| `JogBridge-<version>-Setup-x64.exe` | Offline installer for the current Windows user |
+| `JogBridge-<version>-Setup-x64.exe.sha256` | Installer checksum |
 | `JogBridge-<version>-win-x64.zip` | Application, Qt runtime, bundled packs and notices |
 | `Qt-<version>-sources.zip` | Corresponding Qt library sources |
 | `SHA256SUMS.txt` | SHA-256 hashes for both archives |
 
 ## Update an installation
 
-Close JogBridge, extract the new build into its own folder and open it. Version 1.0 stores profiles and custom packs under `%LOCALAPPDATA%\JogBridge\1.0`. Keep your workspace and any backup copies private.
+Close JogBridge. For setup installations, remove the existing version under **Windows Settings → Apps** before reinstalling. For portable installations, extract the new build into a fresh folder. Profiles and custom packs stay under `%LOCALAPPDATA%\JogBridge\1.0`.
 
 Use **Lighting → Live** to activate physical lighting after confirming its destination. Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F11</kbd> to stop mappings and lighting.
 
