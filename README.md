@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">JogBridge for Windows</h1>
 <p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
-<p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.0.3/JogBridge-1.0.3-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.0.3/JogBridge-1.0.3-win-x64.zip">Portable ZIP</a></p>
+<p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.0.4/JogBridge-1.0.4-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.0.4/JogBridge-1.0.4-win-x64.zip">Portable ZIP</a></p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">Browse releases</a> ·
   <a href="https://github.com/JogBridge/controller-packs">Controller catalog</a> ·
