@@ -2,7 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge Windows版</h1>
-<p align="center"><a href="README.md">English</a> · <strong>日本語</strong></p>
+<p align="center"><a href="README.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-Setup-x64.exe"><strong>Windows x64 版をダウンロード</strong></a> ·
   <a href="https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-win-x64.zip">ポータブル ZIP</a>

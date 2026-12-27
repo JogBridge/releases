@@ -2,7 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge for Windows</h1>
-<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
+<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-win-x64.zip">Portable ZIP</a></p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">Browse releases</a> ·
@@ -14,7 +14,7 @@ If 1.1.2 or earlier shows “Update failed” or “apply (62097)”, quit JogBr
 
 Explore [105 controller layouts](https://jogbridge.riyo.me/?lang=en#controllers) and read release notes offline in **Settings → History**.
 
-Open **Settings → Support** to report a bug, share a hardware test or request a controller in English or Japanese. You can review and copy diagnostics before posting. GitHub reports are public.
+Open **Settings → Support** to report a bug, share a hardware test or request a controller. You can review and copy diagnostics before posting. GitHub reports are public.
 
 ## Download and run
 
