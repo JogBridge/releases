@@ -4,8 +4,8 @@
 <h1 align="center">JogBridge Windows版</h1>
 <p align="center"><a href="README.md">English</a> · <strong>日本語</strong></p>
 <p align="center">
-  <a href="https://github.com/JogBridge/releases/releases/download/v1.0.4/JogBridge-1.0.4-Setup-x64.exe"><strong>Windows x64 版をダウンロード</strong></a> ·
-  <a href="https://github.com/JogBridge/releases/releases/download/v1.0.4/JogBridge-1.0.4-win-x64.zip">ポータブル ZIP</a>
+  <a href="https://github.com/JogBridge/releases/releases/download/v1.1.0/JogBridge-1.1.0-Setup-x64.exe"><strong>Windows x64 版をダウンロード</strong></a> ·
+  <a href="https://github.com/JogBridge/releases/releases/download/v1.1.0/JogBridge-1.1.0-win-x64.zip">ポータブル ZIP</a>
 </p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">リリース一覧</a> ·
