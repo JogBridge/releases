@@ -3,14 +3,14 @@
 </p>
 <h1 align="center">JogBridge for Windows</h1>
 <p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
-<p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.1.2/JogBridge-1.1.2-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.1.2/JogBridge-1.1.2-win-x64.zip">Portable ZIP</a></p>
+<p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.1.3/JogBridge-1.1.3-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.1.3/JogBridge-1.1.3-win-x64.zip">Portable ZIP</a></p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">Browse releases</a> ·
   <a href="https://github.com/JogBridge/controller-packs">Controller catalog</a> ·
   <a href="https://github.com/JogBridge/community">Get help</a>
 </p>
 
-If an older build reports “Update failed”, quit JogBridge from the system tray and run the installer above. Your profiles are preserved.
+If 1.1.2 or earlier shows “Update failed” or “apply (62097)”, quit JogBridge from the system tray and run the installer above once. Your profiles and mappings are preserved.
 
 Open **Settings → Support** to report a bug, share a hardware test or request a controller in English or Japanese. You can review and copy diagnostics before posting. GitHub reports are public.
 
