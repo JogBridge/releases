@@ -4,8 +4,8 @@
 <h1 align="center">JogBridge Windows版</h1>
 <p align="center"><a href="README.md">English</a> · <strong>日本語</strong></p>
 <p align="center">
-  <a href="https://github.com/JogBridge/releases/releases/download/v1.1.1/JogBridge-1.1.1-Setup-x64.exe"><strong>Windows x64 版をダウンロード</strong></a> ·
-  <a href="https://github.com/JogBridge/releases/releases/download/v1.1.1/JogBridge-1.1.1-win-x64.zip">ポータブル ZIP</a>
+  <a href="https://github.com/JogBridge/releases/releases/download/v1.1.2/JogBridge-1.1.2-Setup-x64.exe"><strong>Windows x64 版をダウンロード</strong></a> ·
+  <a href="https://github.com/JogBridge/releases/releases/download/v1.1.2/JogBridge-1.1.2-win-x64.zip">ポータブル ZIP</a>
 </p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">リリース一覧</a> ·
@@ -14,6 +14,8 @@
 </p>
 
 旧版で更新に失敗する場合は、タスクトレイのメニューで JogBridge を終了し、上のインストーラーで上書き更新してください。プロファイルは保持されます。
+
+**設定 → サポート** から、不具合の報告、実機テストの報告、対応機種のリクエストができます。診断情報は内容を確認してからコピーできます。GitHub への投稿は公開されます。
 
 ## インストールと初回起動
 
