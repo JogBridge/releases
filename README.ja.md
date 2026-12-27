@@ -4,14 +4,16 @@
 <h1 align="center">JogBridge Windows版</h1>
 <p align="center"><a href="README.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p align="center">
-  <a href="https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-Setup-x64.exe"><strong>Windows x64 版をダウンロード</strong></a> ·
-  <a href="https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-win-x64.zip">ポータブル ZIP</a>
+  <a href="https://github.com/JogBridge/releases/releases/download/v1.2.1/JogBridge-1.2.1-Setup-x64.exe"><strong>Windows x64 版をダウンロード</strong></a> ·
+  <a href="https://github.com/JogBridge/releases/releases/download/v1.2.1/JogBridge-1.2.1-win-x64.zip">ポータブル ZIP</a>
 </p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">リリース一覧</a> ·
   <a href="https://jogbridge.riyo.me/?lang=ja#controllers">対応機種を検索</a> ·
   <a href="https://github.com/JogBridge/community/blob/main/README.ja.md">使い方の相談</a>
 </p>
+
+**1.2.1** では英語、日本語、韓国語、中国語（簡体字・繁体字）をインストール時に選択できます。**設定 → 表示言語** で再起動せずに切り替えられます。
 
 1.1.2以前で「更新できませんでした」や「apply (62097)」が表示された場合は、システムトレイから JogBridge を終了し、上のインストーラーで一度だけ上書き更新してください。プロファイルと割り当ては保持されます。
 

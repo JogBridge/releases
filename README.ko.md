@@ -4,13 +4,13 @@
 
 [Windows 다운로드](https://jogbridge.riyo.me/?lang=ko#download) · [데모](https://jogbridge.riyo.me/?lang=ko#demo) · [지원 기기](https://jogbridge.riyo.me/?lang=ko#controllers) · [업데이트 내역](https://jogbridge.riyo.me/?lang=ko#updates)
 
-[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-win-x64.zip)
+[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.1/JogBridge-1.2.1-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.1/JogBridge-1.2.1-win-x64.zip)
 
 Windows 버전은 105개 모델의 레이아웃을 제공합니다. 기종과 세대를 확인하세요. LED 및 레벨 미터 출력은 모델에 따라 다릅니다.
 
 Windows 트레이에서 JogBridge를 종료하고 설치 파일을 실행하세요. 1.1.2 이하에서 apply (62097) 오류가 나면 한 번 수동 설치하세요. 프로필과 사용자 팩은 유지됩니다. 포터블 ZIP은 새 폴더에 모두 풀고 JogBridge.exe를 실행하세요.
 
-1.2.0 앱은 영어와 일본어를 지원합니다. 실제 장치 없이 사용하려면 **Virtual device → Run test**를 선택하세요. **Settings → History**에서 변경 사항을 확인할 수 있습니다.
+**1.2.1**부터 한국어, 영어, 일본어, 중국어 간체와 번체를 지원합니다. 설치할 때 한국어를 선택하거나 **설정 → 언어**에서 바로 바꿀 수 있습니다. 장치 없이도 **가상 장치 → 테스트 시작**으로 체험해 보세요.
 
 ![Traktor Kontrol S4 MK3](assets/s4mk3.png)
 

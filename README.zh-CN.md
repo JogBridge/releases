@@ -4,13 +4,13 @@
 
 [下载 Windows 版](https://jogbridge.riyo.me/?lang=zh-CN#download) · [演示](https://jogbridge.riyo.me/?lang=zh-CN#demo) · [支持机型](https://jogbridge.riyo.me/?lang=zh-CN#controllers) · [更新记录](https://jogbridge.riyo.me/?lang=zh-CN#updates)
 
-[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.0/JogBridge-1.2.0-win-x64.zip)
+[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.1/JogBridge-1.2.1-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.1/JogBridge-1.2.1-win-x64.zip)
 
 Windows 版内置105款布局。请核对具体型号和硬件版本。LED 和电平表的输出支持取决于机型。
 
 从 Windows 托盘退出 JogBridge，再运行安装程序。若1.1.2或更早版本出现 apply (62097)，请手动安装一次，配置文件和自定义控制器包会保留。便携版请完整解压到新文件夹后运行 JogBridge.exe。
 
-1.2.0 应用提供英文和日文界面。没有实机时可通过 **Virtual device → Run test** 试用。打开 **Settings → History** 查看更新记录。
+**1.2.1** 支持简体中文、繁体中文、韩语、英语和日语。安装时可选择语言，也可在 **设置 → 语言** 中立即切换。没有硬件时可使用 **虚拟设备 → 开始测试**。
 
 ![Traktor Kontrol S4 MK3](assets/s4mk3.png)
 
