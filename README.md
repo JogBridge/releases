@@ -14,9 +14,9 @@
 
 If 1.1.2 or earlier shows “Update failed” or “apply (62097)”, quit JogBridge from the system tray and run the installer above once. Your profiles and mappings are preserved.
 
-Explore [105 controller layouts](https://jogbridge.riyo.me/?lang=en#controllers) and read release notes offline in **Settings → History**.
+Explore [105 controller layouts](https://jogbridge.riyo.me/en/controllers/) and read release notes offline in **Settings → History**.
 
-Open **Settings → Support** to report a bug, share a hardware test or request a controller. You can review and copy diagnostics before posting. GitHub reports are public.
+Open **Settings → Support** to report a bug, share controller feedback or request a controller. You can review and copy diagnostics before posting. GitHub reports are public.
 
 ## Download and run
 

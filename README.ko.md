@@ -2,7 +2,7 @@
 <h1 align="center">JogBridge Windows 다운로드</h1>
 <p align="center"><a href="README.md">English</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-[Windows 다운로드](https://jogbridge.riyo.me/?lang=ko#download) · [데모](https://jogbridge.riyo.me/?lang=ko#demo) · [지원 기기](https://jogbridge.riyo.me/?lang=ko#controllers) · [업데이트 내역](https://jogbridge.riyo.me/?lang=ko#updates)
+[Windows 다운로드](https://jogbridge.riyo.me/ko/downloads/) · [데모](https://jogbridge.riyo.me/ko/#demo) · [지원 기기](https://jogbridge.riyo.me/ko/controllers/) · [업데이트 내역](https://jogbridge.riyo.me/ko/#updates)
 
 [Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-win-x64.zip)
 
@@ -27,4 +27,4 @@ Get-Content .\JogBridge-*-Setup-x64.exe.sha256
 
 **Ctrl + Shift + F11** 또는 트레이의 **Emergency stop**으로 매핑, 매크로와 조명을 중지합니다.
 
-[다운로드](https://github.com/JogBridge/releases/blob/main/README.ko.md) · [팩 제작](https://github.com/JogBridge/controller-packs/blob/main/README.ko.md) · [커뮤니티](https://github.com/JogBridge/community/blob/main/README.ko.md) · [질문하기](https://github.com/JogBridge/community/discussions)
+[다운로드](https://github.com/JogBridge/releases/blob/main/README.ko.md) · [컨트롤러 팩](https://github.com/JogBridge/controller-packs/blob/main/README.ko.md) · [커뮤니티](https://github.com/JogBridge/community/blob/main/README.ko.md) · [질문하기](https://github.com/JogBridge/community/discussions)
