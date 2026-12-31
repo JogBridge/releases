@@ -2,7 +2,7 @@
 <h1 align="center">JogBridge Windows 下載</h1>
 <p align="center"><a href="README.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong></p>
 
-[下載 Windows 版](https://jogbridge.riyo.me/?lang=zh-TW#download) · [示範](https://jogbridge.riyo.me/?lang=zh-TW#demo) · [支援機型](https://jogbridge.riyo.me/?lang=zh-TW#controllers) · [更新記錄](https://jogbridge.riyo.me/?lang=zh-TW#updates)
+[下載 Windows 版](https://jogbridge.riyo.me/zh-tw/downloads/) · [示範](https://jogbridge.riyo.me/zh-tw/#demo) · [支援機型](https://jogbridge.riyo.me/zh-tw/controllers/) · [更新記錄](https://jogbridge.riyo.me/zh-tw/#updates)
 
 [Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-win-x64.zip)
 
@@ -27,4 +27,4 @@ Get-Content .\JogBridge-*-Setup-x64.exe.sha256
 
 按 **Ctrl + Shift + F11** 或選擇系統匣選單中的 **Emergency stop**，即可停止對映、巨集和燈光輸出。
 
-[下載](https://github.com/JogBridge/releases/blob/main/README.zh-TW.md) · [製作控制器套件](https://github.com/JogBridge/controller-packs/blob/main/README.zh-TW.md) · [社群](https://github.com/JogBridge/community/blob/main/README.zh-TW.md) · [參與討論](https://github.com/JogBridge/community/discussions)
+[下載](https://github.com/JogBridge/releases/blob/main/README.zh-TW.md) · [控制器套件](https://github.com/JogBridge/controller-packs/blob/main/README.zh-TW.md) · [社群](https://github.com/JogBridge/community/blob/main/README.zh-TW.md) · [參與討論](https://github.com/JogBridge/community/discussions)

@@ -9,7 +9,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">リリース一覧</a> ·
-  <a href="https://jogbridge.riyo.me/?lang=ja#controllers">対応機種を検索</a> ·
+  <a href="https://jogbridge.riyo.me/ja/controllers/">対応機種を検索</a> ·
   <a href="https://github.com/JogBridge/community/blob/main/README.ja.md">使い方の相談</a>
 </p>
 
@@ -17,9 +17,9 @@
 
 1.1.2以前で「更新できませんでした」や「apply (62097)」が表示された場合は、システムトレイから JogBridge を終了し、上のインストーラーで一度だけ上書き更新してください。プロファイルと割り当ては保持されます。
 
-[全105機種のレイアウト](https://jogbridge.riyo.me/?lang=ja#controllers)を検索できます。**設定 → 更新履歴** ではオフラインでも変更点を確認できます。
+[全105機種のレイアウト](https://jogbridge.riyo.me/ja/controllers/)を検索できます。**設定 → 更新履歴** ではオフラインでも変更点を確認できます。
 
-**設定 → サポート** から、不具合の報告、実機テストの報告、対応機種のリクエストができます。診断情報は内容を確認してからコピーできます。GitHub への投稿は公開されます。
+**設定 → サポート** から、不具合の報告、機種の動作状況の共有、対応機種のリクエストができます。診断情報は内容を確認してからコピーできます。GitHub への投稿は公開されます。
 
 ## インストールと初回起動
 
