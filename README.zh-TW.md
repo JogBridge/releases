@@ -4,13 +4,13 @@
 
 [下載 Windows 版](https://jogbridge.riyo.me/zh-tw/downloads/) · [示範](https://jogbridge.riyo.me/zh-tw/#demo) · [支援機型](https://jogbridge.riyo.me/zh-tw/controllers/) · [更新記錄](https://jogbridge.riyo.me/zh-tw/#updates)
 
-[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-win-x64.zip)
+[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.3.0/JogBridge-1.3.0-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.3.0/JogBridge-1.3.0-win-x64.zip)
 
 Windows 版內建105款佈局。請核對具體型號和硬體版本。LED 和電平表的輸出支援取決於機型。
 
 從 Windows 系統匣退出 JogBridge，再執行安裝程式。若1.1.2或更早版本出現 apply (62097)，請手動安裝一次，設定檔和自定義控制器套件會保留。便攜版請完整解壓到新資料夾後執行 JogBridge.exe。
 
-**1.2.2**  新增套件編輯快速鍵，控制器重新連線後會自動恢復對映。
+**1.3.0**  可在俯視圖或 DJ 視角下排列最多 8 台控制器，並分別設定對映。Live 燈光輸出錯誤會依裝置顯示。改善了設定檔儲存和更新失敗後的復原功能。
 
 ![Traktor Kontrol S4 MK3](assets/s4mk3.png)
 

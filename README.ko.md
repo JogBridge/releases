@@ -4,13 +4,13 @@
 
 [Windows 다운로드](https://jogbridge.riyo.me/ko/downloads/) · [데모](https://jogbridge.riyo.me/ko/#demo) · [지원 기기](https://jogbridge.riyo.me/ko/controllers/) · [업데이트 내역](https://jogbridge.riyo.me/ko/#updates)
 
-[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-win-x64.zip)
+[Windows x64 Setup](https://github.com/JogBridge/releases/releases/download/v1.3.0/JogBridge-1.3.0-Setup-x64.exe) · [Portable ZIP](https://github.com/JogBridge/releases/releases/download/v1.3.0/JogBridge-1.3.0-win-x64.zip)
 
 Windows 버전은 105개 모델의 레이아웃을 제공합니다. 기종과 세대를 확인하세요. LED 및 레벨 미터 출력은 모델에 따라 다릅니다.
 
 Windows 트레이에서 JogBridge를 종료하고 설치 파일을 실행하세요. 1.1.2 이하에서 apply (62097) 오류가 나면 한 번 수동 설치하세요. 프로필과 사용자 팩은 유지됩니다. 포터블 ZIP은 새 폴더에 모두 풀고 JogBridge.exe를 실행하세요.
 
-**1.2.2**  팩 편집기에 단축키를 추가했습니다. 컨트롤러가 다시 연결되면 매핑이 자동으로 재개됩니다.
+**1.3.0**  위에서 보기 또는 DJ 시점에서 컨트롤러를 최대 8대까지 배치하고 각각 따로 매핑할 수 있습니다. Live 조명 출력 오류를 기기별로 표시하며 프로필 저장과 업데이트 실패 시 복구를 개선했습니다.
 
 ![Traktor Kontrol S4 MK3](assets/s4mk3.png)
 
