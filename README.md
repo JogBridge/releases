@@ -3,14 +3,14 @@
 </p>
 <h1 align="center">JogBridge for Windows</h1>
 <p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
-<p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.2.2/JogBridge-1.2.2-win-x64.zip">Portable ZIP</a></p>
+<p align="center"><a href="https://github.com/JogBridge/releases/releases/download/v1.3.0/JogBridge-1.3.0-Setup-x64.exe"><strong>Download JogBridge Setup for Windows x64</strong></a> · <a href="https://github.com/JogBridge/releases/releases/download/v1.3.0/JogBridge-1.3.0-win-x64.zip">Portable ZIP</a></p>
 <p align="center">
   <a href="https://github.com/JogBridge/releases/releases">Browse releases</a> ·
   <a href="https://github.com/JogBridge/controller-packs">Controller catalog</a> ·
   <a href="https://github.com/JogBridge/community">Get help</a>
 </p>
 
-**1.2.2**  Added keyboard shortcuts to the Pack editor. Mappings now resume automatically when your controller reconnects.
+**1.3.0**  Arrange up to eight controllers in Top view or DJ view and map each one independently. Live lighting now reports output errors per controller. Improved profile saving and update recovery.
 
 If 1.1.2 or earlier shows “Update failed” or “apply (62097)”, quit JogBridge from the system tray and run the installer above once. Your profiles and mappings are preserved.
 
